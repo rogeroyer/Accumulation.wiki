@@ -23,6 +23,7 @@
     - http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
 - [Hadoop Warning solution](http://blog.csdn.net/ligt0610/article/details/47757013)
+- [Hadoop源码编译](http://www.cnblogs.com/water-sky/p/6893137.html)
 
 - yarn commomd:
     - https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YarnCommands.html#User_Commands
