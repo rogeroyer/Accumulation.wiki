@@ -22,6 +22,8 @@
     - https://segmentfault.com/a/1190000009366767#articleHeader2
     - http://hadoop.apache.org/docs/r1.0.4/cn/quickstart.html
 
+- [Hadoop Warning solution](http://blog.csdn.net/ligt0610/article/details/47757013)
+
 - yarn commomd:
     - https://hadoop.apache.org/docs/stable/hadoop-yarn/hadoop-yarn-site/YarnCommands.html#User_Commands
     - https://docs.hortonworks.com/HDPDocuments/HDP2/HDP-2.6.1/bk_yarn-resource-management/content/ch_yarn_rest_apis.html
